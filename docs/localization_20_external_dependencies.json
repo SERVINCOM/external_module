@@ -8,6 +8,6 @@
     "license": "AGPL-3",
     "provisional": true,
     "deployment": "Update the existing OCA/mis-builder checkout; do not add a duplicate addon here.",
-    "upstream_tests": "Odoo and OCB checks passed on this exact commit; local installation pending."
+    "upstream_tests": "Odoo and OCB checks passed on this exact commit; existing OCA checkout installed and l10n_es_mis_report integration tests passed. The full MIS Builder test suite was not run locally."
   }
 ]

@@ -2,7 +2,8 @@
 
 Preparación de SERVINCOM SOLUCIONES, S.L., revisada el 30 de noviembre de 2026.
 
-**Estado: instalación y pruebas en curso en una demo existente.**
+**Estado: 54 de 56 módulos comprobados e instalados en tres demos existentes;
+dos módulos pendientes.**
 No equivale a una aprobación de OCA ni a una validación de declaraciones fiscales.
 
 ## Alcance y procedencia
@@ -66,9 +67,11 @@ que pueda ocultar o duplicar la que ya exista en `addons_path`.
 
 ## Instalación y comprobación
 
-Primero se prueba en una base de demo existente autorizada. No se continúa a
-las demás si aparece un fallo. El orden topológico de los addons de esta copia
-está en `localization_20_install_order.txt`.
+Cada módulo y sus dependencias se prueban primero en una base de demo existente
+autorizada. Un fallo bloquea el despliegue del módulo afectado y de sus
+dependientes. Los módulos independientes que ya han pasado pueden continuar a
+las otras bases autorizadas, tras comprobar su árbol de dependencias. El orden
+topológico está en `localization_20_install_order.txt`.
 
 La instalación operativa debe pasar por el controlador autorizado del proyecto
 de administración de servidores. No instalar paquetes del sistema, alterar
@@ -91,21 +94,22 @@ transmitir facturas a AEAT/ATC.
 
 Pruebas mínimas pendientes:
 
-1. Instalar y ejecutar las pruebas incluidas de cada addon en la demo autorizada.
-2. Revisar estado instalado, logs, salud HTTP, menús y permisos AEAT/ATC.
+1. Resolver el fallo de pruebas de `l10n_es_vat_prorate` y después comprobar
+   `l10n_es_aeat_mod303_vat_prorate`, que depende de él.
+2. Revisar menús y permisos AEAT/ATC desde Odoo.
 3. Abrir, calcular y comprobar 420 y 425 con datos de prueba existentes;
    contrastar cuotas, rectificativas y compensaciones.
 4. Generar borrador PDF y fichero de presentación sin enviarlo. Las pruebas
    upstream simulan la descarga y ejecución Java y no prueban el programa real.
 5. Comprobar multicompañía y acceso de un usuario sin permisos fiscales.
 6. Comprobar que el SII sigue desactivado y no se han enviado facturas.
-7. Repetir instalación/actualización y comprobaciones en las otras bases
-   autorizadas solo después de superar la primera.
+7. Instalar los dos módulos pendientes en las otras bases autorizadas solo
+   después de resolver el fallo y superar sus pruebas.
 
 ## Validación realizada
 
 - 56 manifests 20.0 con datos referenciados presentes e iconos originales.
-- 606 ficheros Python analizados sin ejecutarlos ni generar bytecode.
+- 608 ficheros Python analizados sin ejecutarlos ni generar bytecode.
 - 248 documentos XML bien formados.
 - 56 catálogos `es.po` comprobados con `msgfmt --check --check-format`.
 - Comparación SHA-256 con las fuentes fijadas, salvo las traducciones locales
@@ -114,12 +118,26 @@ Pruebas mínimas pendientes:
 Se conservan seis avisos no bloqueantes de cabeceras PO originales upstream
 (campos Language/Language-Team), sin modificar sus traducciones.
 
-Las comprobaciones anteriores son estáticas; las pruebas Odoo están en curso.
-No se ha validado ningún formulario en navegador. La propuesta de prorrata de IVA
-[5398](https://github.com/OCA/l10n-spain/pull/5398) no tenía resultados CI en su
-último commit al revisarla: requiere pruebas locales antes de desplegarla.
-Los 420 y 425 tenían pruebas Odoo/OCB correctas, pero seguían pendientes de
-integración, dependencias publicadas y comprobaciones de contribución OCA.
+En una demo existente han terminado correctamente las operaciones de 54 de los
+56 módulos del inventario, con 706 pruebas Odoo correctas. Dos de esos módulos
+(`l10n_es_partner_mercantil` y `account_statement_import_base`) no incluyen
+pruebas propias: se ha comprobado su instalación, no una batería inexistente.
+Los resultados por módulo están registrados en `upstream_modules.json`.
+
+Quedan pendientes `l10n_es_vat_prorate`, instalado en la primera demo con un
+fallo de pruebas aún por diagnosticar, y `l10n_es_aeat_mod303_vat_prorate`, no
+instalado al depender del anterior. Los otros 54 módulos se han instalado en
+las tres bases existentes. En cada una de las otras dos se han ejecutado 27
+operaciones de instalación con 297 pruebas correctas; sus dependencias ya se
+habían probado individualmente en la primera. La consulta final del inventario
+confirma los 54 módulos instalados y sus versiones en las tres bases. No se han creado ni clonado bases,
+configurado certificados ni activado envíos electrónicos.
+
+No se ha validado ningún formulario en navegador ni la generación real de los
+PDF de ATC. Los 420 y 425 han pasado respectivamente 16 y 6 pruebas Odoo en la
+demo, y se han repetido correctamente con las nuevas extensiones instaladas;
+esas pruebas simulan la ejecución del programa Java. La instalación de
+una propuesta no equivale a su aprobación por OCA.
 
 ## Actualizaciones futuras
 

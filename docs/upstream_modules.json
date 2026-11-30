@@ -10,8 +10,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "476ec4b8a1075565cb54f8b3bb73d7332245a752f98b861ed44e54a1a247076e"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "476ec4b8a1075565cb54f8b3bb73d7332245a752f98b861ed44e54a1a247076e",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 36
   },
   {
     "module": "account_banking_mandate",
@@ -24,8 +26,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "48a554478e958f5647a5fece1280b87fe83a30d6d07f77477325b1042ab4b7b2"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "48a554478e958f5647a5fece1280b87fe83a30d6d07f77477325b1042ab4b7b2",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 29
   },
   {
     "module": "account_banking_pain_base",
@@ -38,8 +42,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "f30f648a7867e276f8ddc1720164d1e77dc8ad57650f559643971bc9ea9ffdbf"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "f30f648a7867e276f8ddc1720164d1e77dc8ad57650f559643971bc9ea9ffdbf",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 17
   },
   {
     "module": "account_banking_sepa_direct_debit",
@@ -52,8 +58,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "1d9ee9db4884ad6595efc4cbdff9be06af469782fe829ccbf947b32bb8944ff5"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "1d9ee9db4884ad6595efc4cbdff9be06af469782fe829ccbf947b32bb8944ff5",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 13
   },
   {
     "module": "account_invoice_refund_link",
@@ -72,8 +80,10 @@
         "reason": "explicit English partner language for reference assertions"
       }
     ],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "62bd06137033470222ea0b260c7448de86f3881c0fd0e23deb9547b37ab28168"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "62bd06137033470222ea0b260c7448de86f3881c0fd0e23deb9547b37ab28168",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 6
   },
   {
     "module": "account_payment_mode",
@@ -86,8 +96,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "4c9d8ffbbe82bd0209f66c909a59d56dcd77d1efc9156e08b5ab5849bbe47cc2"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "4c9d8ffbbe82bd0209f66c909a59d56dcd77d1efc9156e08b5ab5849bbe47cc2",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 22
   },
   {
     "module": "account_payment_order",
@@ -100,8 +112,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "8c6f6308c27db3591c8115cef1304dbde3b62dcd09d5362661ae71314672af5e"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "8c6f6308c27db3591c8115cef1304dbde3b62dcd09d5362661ae71314672af5e",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 26
   },
   {
     "module": "account_statement_base",
@@ -114,8 +128,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "d997e3f9b28e58f258c6b2699cc0a24505214b7c34483e2572a5c2d3914f3e76"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "d997e3f9b28e58f258c6b2699cc0a24505214b7c34483e2572a5c2d3914f3e76",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 1
   },
   {
     "module": "account_statement_import_base",
@@ -128,8 +144,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "a12eeaced78410154333261afe1768b037031c815e8f3d5263387a6aec0b7db1"
+    "validation_status": "odoo20_install_passed_no_upstream_tests",
+    "source_tree_sha256": "a12eeaced78410154333261afe1768b037031c815e8f3d5263387a6aec0b7db1",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 0
   },
   {
     "module": "account_statement_import_file",
@@ -142,8 +160,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "18fd67f825c594aa1653269ec53055cb8f16cd32d88a1f265e49e3ff5633067c"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "18fd67f825c594aa1653269ec53055cb8f16cd32d88a1f265e49e3ff5633067c",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 3
   },
   {
     "module": "account_tax_balance",
@@ -156,8 +176,10 @@
     "upstream_status": "merged",
     "provisional": false,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "1cb49075f6b83812768ca64661c70f954d9c8ebeb03931ac440174f4dccca95e"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "1cb49075f6b83812768ca64661c70f954d9c8ebeb03931ac440174f4dccca95e",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 11
   },
   {
     "module": "base_iso3166",
@@ -170,8 +192,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "59fc2e23cf0528e77ce7acd92f6fc7897c5f16e7018e6799e74f331c920010f1"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "59fc2e23cf0528e77ce7acd92f6fc7897c5f16e7018e6799e74f331c920010f1",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 8
   },
   {
     "module": "base_location",
@@ -190,9 +214,11 @@
         "reason": "Spanish translation for city Code field"
       }
     ],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
+    "validation_status": "odoo20_module_tests_passed",
     "source_tree_sha256": "bbd569d2d962ab0a34b3ba8b5221bdcf54899a3c26d94a821efa0fa14be99afd",
-    "source_branch": "20.0-mig-base_location-city_code"
+    "source_branch": "20.0-mig-base_location-city_code",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 18
   },
   {
     "module": "base_location_geonames_import",
@@ -205,8 +231,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "d29574588cd2df54f25c356397527f442a93bdf0fdd2a87a337d0ee6362e25a1"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "d29574588cd2df54f25c356397527f442a93bdf0fdd2a87a337d0ee6362e25a1",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 7
   },
   {
     "module": "l10n_es_account_asset",
@@ -219,8 +247,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "6da9d1fd251e84de6294625db6cbae4543d67346632bd8b808c90f964d69d817"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "6da9d1fd251e84de6294625db6cbae4543d67346632bd8b808c90f964d69d817",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 18
   },
   {
     "module": "l10n_es_account_banking_sepa_fsdd",
@@ -233,8 +263,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "05bf2432905cfaff3408da2f69854139fbf4e4e6f8ee0d986cdec2f4ddb4eecd"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "05bf2432905cfaff3408da2f69854139fbf4e4e6f8ee0d986cdec2f4ddb4eecd",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 4
   },
   {
     "module": "l10n_es_account_partial_deductibility",
@@ -247,8 +279,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "d02b834da1bd58db6ef9d4231ed91419c2363224885b479c531b9f7b9e7797a0"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "d02b834da1bd58db6ef9d4231ed91419c2363224885b479c531b9f7b9e7797a0",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 8
   },
   {
     "module": "l10n_es_account_statement_import_n43",
@@ -261,8 +295,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "016be048d1c92e6261d39303b1000428cfbaf86a9e97f1f7dbf5cfbc964ec41e"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "016be048d1c92e6261d39303b1000428cfbaf86a9e97f1f7dbf5cfbc964ec41e",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 11
   },
   {
     "module": "l10n_es_aeat",
@@ -275,8 +311,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "cce6daab40432953aa0ac230eb1601632abadc9f6130eb7e34962e6696e96293"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "cce6daab40432953aa0ac230eb1601632abadc9f6130eb7e34962e6696e96293",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 66
   },
   {
     "module": "l10n_es_aeat_mod111",
@@ -289,8 +327,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "dbf6759388e108f910fbad7b20fa6d701bbd3ef4ff517570146dd886bbd88cf4"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "dbf6759388e108f910fbad7b20fa6d701bbd3ef4ff517570146dd886bbd88cf4",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 1
   },
   {
     "module": "l10n_es_aeat_mod115",
@@ -303,8 +343,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "8bc41b79810c9a53f564ffbda633e5714e57d7cdb743650f4b8a658360a07103"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "8bc41b79810c9a53f564ffbda633e5714e57d7cdb743650f4b8a658360a07103",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 2
   },
   {
     "module": "l10n_es_aeat_mod123",
@@ -317,8 +359,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "0d5392f42ca36edc382a9df6174c790c86fa25350bd1e7feece73359777ebd33"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "0d5392f42ca36edc382a9df6174c790c86fa25350bd1e7feece73359777ebd33",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 5
   },
   {
     "module": "l10n_es_aeat_mod130",
@@ -331,8 +375,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "88fa8f1e509b6037949f95c47f6afc3c76b93587b2ed4265d3cd6e2b07c99c83"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "88fa8f1e509b6037949f95c47f6afc3c76b93587b2ed4265d3cd6e2b07c99c83",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 8
   },
   {
     "module": "l10n_es_aeat_mod190",
@@ -345,8 +391,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "b43cbed8ad267fefb3bab2453f4d6530b13b6cba617bfeb42e86604c694ad040"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "b43cbed8ad267fefb3bab2453f4d6530b13b6cba617bfeb42e86604c694ad040",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 12
   },
   {
     "module": "l10n_es_aeat_mod216",
@@ -359,8 +407,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "f319a4974de6c94bcc8821400febff5f1f8aa340591c58d8e80557542458794e"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "f319a4974de6c94bcc8821400febff5f1f8aa340591c58d8e80557542458794e",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 2
   },
   {
     "module": "l10n_es_aeat_mod296",
@@ -373,8 +423,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "88de9df70dc6560b26dc44fe2631ed5acbf7bf6b24cc0cfef5daa506c5bbdec2"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "88de9df70dc6560b26dc44fe2631ed5acbf7bf6b24cc0cfef5daa506c5bbdec2",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 5
   },
   {
     "module": "l10n_es_aeat_mod303",
@@ -387,8 +439,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "ae48fede1423a429eae74ef0f0276ed5fa3faf6edaa2bebf05041f337401fad4"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "ae48fede1423a429eae74ef0f0276ed5fa3faf6edaa2bebf05041f337401fad4",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 15
   },
   {
     "module": "l10n_es_aeat_mod303_vat_prorate",
@@ -401,7 +455,7 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
+    "validation_status": "pending_dependency_validation",
     "source_tree_sha256": "3bdfbd1c80fdee86809efb601e92f3963e2461c4f883ec413cc7fecf8fb03d4e"
   },
   {
@@ -415,8 +469,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "8db0aa1e9d4a216a7992ce207001951cc5d9f292c39efa5cbd91ffba2d1ad527"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "8db0aa1e9d4a216a7992ce207001951cc5d9f292c39efa5cbd91ffba2d1ad527",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 18
   },
   {
     "module": "l10n_es_aeat_mod349",
@@ -429,8 +485,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "56732863a4ec2f229d7d531a41fac672017b6b20285f08cd05fb2a6950b16afb"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "56732863a4ec2f229d7d531a41fac672017b6b20285f08cd05fb2a6950b16afb",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 12
   },
   {
     "module": "l10n_es_aeat_mod390",
@@ -443,8 +501,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "71229685ac0bdbc0dff9a7728dd51abe8fae0bf999765d8c3d0d598153174892"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "71229685ac0bdbc0dff9a7728dd51abe8fae0bf999765d8c3d0d598153174892",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 19
   },
   {
     "module": "l10n_es_aeat_mod592",
@@ -457,8 +517,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "1bec3f08f70bc655ee41af71d34e107f625c5b3fc57fc5ed1ea687e5d3bc44d8"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "1bec3f08f70bc655ee41af71d34e107f625c5b3fc57fc5ed1ea687e5d3bc44d8",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 10
   },
   {
     "module": "l10n_es_aeat_partner_check",
@@ -471,8 +533,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "9cf520f8e502d864e3107ae73f81acda376ebbb7156994582b0c418ad378e12f"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "9cf520f8e502d864e3107ae73f81acda376ebbb7156994582b0c418ad378e12f",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 9
   },
   {
     "module": "l10n_es_aeat_sii_invoice_summary",
@@ -485,8 +549,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "ef4530b6874d8abffa5f77066f6a8ee981861bdad99fd4ede9c8e557ede4d0d4"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "ef4530b6874d8abffa5f77066f6a8ee981861bdad99fd4ede9c8e557ede4d0d4",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 7
   },
   {
     "module": "l10n_es_aeat_sii_match",
@@ -499,8 +565,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "f548bcc7da1a3df62221f05704342f2d73e7ecb0cc79cdf78ca76e2b4e30af5b"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "f548bcc7da1a3df62221f05704342f2d73e7ecb0cc79cdf78ca76e2b4e30af5b",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 14
   },
   {
     "module": "l10n_es_aeat_sii_oca",
@@ -519,8 +587,10 @@
         "reason": "Administrative company reassignment only in test fixture; preserve accounting user for SII assertions when stock is installed"
       }
     ],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "595f8f0633d936ec67569e33392488ddab1c5ee0b51bd6aaa01f517aab769794"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "595f8f0633d936ec67569e33392488ddab1c5ee0b51bd6aaa01f517aab769794",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 57
   },
   {
     "module": "l10n_es_atc",
@@ -533,8 +603,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "51f02764a0ee9f55868612238e3e72c83fa03e5ef5d685a98f7f73b17708a923"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "51f02764a0ee9f55868612238e3e72c83fa03e5ef5d685a98f7f73b17708a923",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 4
   },
   {
     "module": "l10n_es_atc_mod415",
@@ -568,8 +640,10 @@
         "reason": "assert rendered year and absence of placeholders"
       }
     ],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "d9cf09e5e0414e0868ec6b14431d10d215f4b4e7d8efa216c10916f12116ad9d"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "d9cf09e5e0414e0868ec6b14431d10d215f4b4e7d8efa216c10916f12116ad9d",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 10
   },
   {
     "module": "l10n_es_atc_mod417",
@@ -582,8 +656,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "9b6408cb1eb912fa243f2d14a1c477123ccd185bb755e43ad26ff788d8f99a8e"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "9b6408cb1eb912fa243f2d14a1c477123ccd185bb755e43ad26ff788d8f99a8e",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 10
   },
   {
     "module": "l10n_es_atc_mod420",
@@ -596,8 +672,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "4d6cc68d9ce39817a6ec17a3d09c67e44ca5e8df1bbc95789fd03b9ef973bcf9"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "4d6cc68d9ce39817a6ec17a3d09c67e44ca5e8df1bbc95789fd03b9ef973bcf9",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 16
   },
   {
     "module": "l10n_es_atc_mod425",
@@ -616,8 +694,10 @@
         "reason": "Spanish translations; no Python, XML or manifest changes."
       }
     ],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "5fc3ba9870062428e1a67320a5eba91dd5a8366cebd19e8f4383b59073524806"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "5fc3ba9870062428e1a67320a5eba91dd5a8366cebd19e8f4383b59073524806",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 6
   },
   {
     "module": "l10n_es_atc_sii_oca",
@@ -636,8 +716,10 @@
         "reason": "Spanish translations; no Python, XML or manifest changes."
       }
     ],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "cd098bc624ea37edfec11f8f45cc53d7741c73a5f90e2dee3a6056399c218358"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "cd098bc624ea37edfec11f8f45cc53d7741c73a5f90e2dee3a6056399c218358",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 18
   },
   {
     "module": "l10n_es_deca_oca",
@@ -661,8 +743,10 @@
         "reason": "Explicit English fixture and rendering context after report lookup restores the user language"
       }
     ],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "523a7c14247985eb776cd496b2ab4b01cbea24dcf54415f306ce27938ed59244"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "523a7c14247985eb776cd496b2ab4b01cbea24dcf54415f306ce27938ed59244",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 17
   },
   {
     "module": "l10n_es_facturae",
@@ -681,8 +765,10 @@
         "reason": "Set the test issuer language explicitly to match the reference XML"
       }
     ],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "09fd072f1b9b6110d791c50b49e5d5060c46936af50474480af03578654c1343"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "09fd072f1b9b6110d791c50b49e5d5060c46936af50474480af03578654c1343",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 74
   },
   {
     "module": "l10n_es_mis_report",
@@ -695,8 +781,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "8599534000f06e94cf4990ba0c034df4de38c120a3e064b47fd28291498db18e"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "8599534000f06e94cf4990ba0c034df4de38c120a3e064b47fd28291498db18e",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 8
   },
   {
     "module": "l10n_es_partner_mercantil",
@@ -709,8 +797,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "aae9f7c5ba63121e371b8479d9d53a4a0659912dc15319cbfd6c32e4a1ec3ded"
+    "validation_status": "odoo20_install_passed_no_upstream_tests",
+    "source_tree_sha256": "aae9f7c5ba63121e371b8479d9d53a4a0659912dc15319cbfd6c32e4a1ec3ded",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 0
   },
   {
     "module": "l10n_es_payment_order_confirming_aef",
@@ -723,8 +813,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "1c6dd9bd3249e8c040daedfc87b068734b9e8e499b46fc63118f51522dc64444"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "1c6dd9bd3249e8c040daedfc87b068734b9e8e499b46fc63118f51522dc64444",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 6
   },
   {
     "module": "l10n_es_reav",
@@ -737,8 +829,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "4146cbb3d38a0cf15cefbfee84b9be3cc51036d025fb015e2b5bf59aedf2a615"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "4146cbb3d38a0cf15cefbfee84b9be3cc51036d025fb015e2b5bf59aedf2a615",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 8
   },
   {
     "module": "l10n_es_toponyms",
@@ -751,8 +845,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "4219aba548d3f9c28472ccac9e811f82e547897289580bf0277bb731c424ddab"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "4219aba548d3f9c28472ccac9e811f82e547897289580bf0277bb731c424ddab",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 1
   },
   {
     "module": "l10n_es_vat_book",
@@ -765,8 +861,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "52ffe3504d160c46d156486c5a90f22f1403287e6d1e66070e730df023a1ca93"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "52ffe3504d160c46d156486c5a90f22f1403287e6d1e66070e730df023a1ca93",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 15
   },
   {
     "module": "l10n_es_vat_book_invoice_summary",
@@ -779,8 +877,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "ce58c13064bd0ffdd7815f70cfdfb05a32b6b7fcbafc6206a94c8e3b3d04c3e8"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "ce58c13064bd0ffdd7815f70cfdfb05a32b6b7fcbafc6206a94c8e3b3d04c3e8",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 1
   },
   {
     "module": "l10n_es_vat_prorate",
@@ -793,7 +893,7 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
+    "validation_status": "odoo20_tests_failed_pending_diagnosis",
     "source_tree_sha256": "11eb4e374a769072427f650f100bcf1c8682858476fb2298b8d0a58795f4725a"
   },
   {
@@ -807,8 +907,10 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "2a3d2aed44884adf160b03929dbbe6c809a21546b4248f0fc926f54190867ba1"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "2a3d2aed44884adf160b03929dbbe6c809a21546b4248f0fc926f54190867ba1",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 7
   },
   {
     "module": "report_qweb_parameter",
@@ -821,8 +923,10 @@
     "upstream_status": "merged",
     "provisional": false,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "bf072fe29d0c8c5f912323f5f287be0e777c4583bde7a6e0782b0b9f023a6a61"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "bf072fe29d0c8c5f912323f5f287be0e777c4583bde7a6e0782b0b9f023a6a61",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 1
   },
   {
     "module": "report_xlsx_helper",
@@ -835,8 +939,10 @@
     "upstream_status": "merged",
     "provisional": false,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "03926c39d12df647b31acd28a7ca5ba49ca360f913211b974bfe747a354a3641"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "03926c39d12df647b31acd28a7ca5ba49ca360f913211b974bfe747a354a3641",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 1
   },
   {
     "module": "report_xml",
@@ -849,7 +955,9 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "2ac18bf9063cc9cb35ac35c05489ede345b0619917a0de3009a11ad30c88a6b8"
+    "validation_status": "odoo20_module_tests_passed",
+    "source_tree_sha256": "2ac18bf9063cc9cb35ac35c05489ede345b0619917a0de3009a11ad30c88a6b8",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 3
   }
 ]
