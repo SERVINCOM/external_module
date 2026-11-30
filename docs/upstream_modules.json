@@ -58,16 +58,18 @@
   {
     "module": "account_invoice_refund_link",
     "upstream_repository": "https://github.com/OCA/account-invoicing",
-    "pull_request": "https://github.com/OCA/account-invoicing/pull/2528",
-    "source_repository": "https://github.com/Expert-Odoo/account-invoicing",
-    "commit": "4f443b743cdb9805d834d8fcb1759b35b8379fc7",
+    "pull_request": "https://github.com/OCA/account-invoicing/pull/2559",
+    "source_repository": "https://github.com/Tecnativa/account-invoicing",
+    "commit": "b0c74a6271d4bff5793cff752e697e8014e96c70",
     "version": "20.0.1.0.0",
     "license": "AGPL-3",
-    "upstream_status": "pending_oca_merge",
-    "provisional": true,
-    "local_changes": [],
+    "upstream_status": "merged",
+    "provisional": false,
+    "local_changes": [
+      "tests/test_invoice_refund_link.py: explicit English partner language for reference assertions"
+    ],
     "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "7cf7d1dfa100ee14b770563c8c233b3137c9dfe7da181992cb9ba38062fa73c8"
+    "source_tree_sha256": "62bd06137033470222ea0b260c7448de86f3881c0fd0e23deb9547b37ab28168"
   },
   {
     "module": "account_payment_mode",
@@ -526,11 +528,16 @@
     "pull_request": "https://github.com/OCA/l10n-spain/pull/5431",
     "source_repository": "https://github.com/Tecnativa/l10n-spain",
     "commit": "2d43492acfd52334031b3653f9a246eca32ed345",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.0.1",
     "license": "AGPL-3",
     "upstream_status": "pending_oca_merge",
     "provisional": true,
-    "local_changes": [],
+    "local_changes": [
+      "i18n/es.po: repair translated subject placeholders and report company",
+      "__manifest__.py: bump to 20.0.1.0.1",
+      "migrations/20.0.1.0.1/post-migration.py: repair exact stale Spanish subject only",
+      "tests/test_l10n_es_atc_mod415.py: assert rendered year and absence of placeholders"
+    ],
     "validation_status": "static_only_pending_odoo_install_and_tests",
     "source_tree_sha256": "d9cf09e5e0414e0868ec6b14431d10d215f4b4e7d8efa216c10916f12116ad9d"
   },
@@ -612,7 +619,10 @@
     "license": "AGPL-3",
     "upstream_status": "pending_oca_merge",
     "provisional": true,
-    "local_changes": [],
+    "local_changes": [
+      "tests/test_deca_controller.py: anonymous database selection for HTTP tests",
+      "tests/test_stock_picking_deca.py: explicit English report test fixture"
+    ],
     "validation_status": "static_only_pending_odoo_install_and_tests",
     "source_tree_sha256": "523a7c14247985eb776cd496b2ab4b01cbea24dcf54415f306ce27938ed59244"
   },

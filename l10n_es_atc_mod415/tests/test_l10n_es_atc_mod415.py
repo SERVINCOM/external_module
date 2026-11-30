@@ -368,6 +368,9 @@ class TestL10nEsAtcMod415(TestL10nEsAtcMod415Base):
             .search([("model", "=", record._name), ("res_id", "=", record.id)])
         )
         self.assertIn(self.model415.company_id.name, mail.subject)
+        self.assertIn(str(self.model415.year), mail.subject)
+        self.assertNotIn("${", mail.subject)
+        self.assertNotIn("{{", mail.subject)
         self.assertNotIn(other_company.name, mail.subject)
         self.assertFalse(mail.auto_delete)
 

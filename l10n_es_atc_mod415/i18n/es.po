@@ -281,13 +281,12 @@ msgstr "Complemento (urbanización, polígono industrial...)"
 
 #. module: l10n_es_atc_mod415
 #: model:mail.template,subject:l10n_es_atc_mod415.email_template_415
-#, fuzzy
 msgid ""
 "Comprobación datos de modelo 415 año {{object.report_id.year}} de "
-"{{user.company_id.name}}"
+"{{object.report_id.company_id.name}}"
 msgstr ""
-"Comprobación datos de modelo 415 año ${object.report_id.year} de "
-"${user.company_id.name}"
+"Comprobación datos de modelo 415 año {{object.report_id.year}} de "
+"{{object.report_id.company_id.name}}"
 
 #. module: l10n_es_atc_mod415
 #: model:mail.template,name:l10n_es_atc_mod415.email_template_415

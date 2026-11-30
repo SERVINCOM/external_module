@@ -54,6 +54,11 @@ class TestDecaController(HttpCase):
         writer.write(out)
         cls.dummy_pdf = out.getvalue()
 
+    def setUp(self):
+        super().setUp()
+        # Select this database in an anonymous session on multi-database hosts.
+        self.authenticate(None, None)
+
     def test_01_not_found(self):
         """Invalid requests return 404."""
         self.picking._get_share_url()

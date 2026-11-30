@@ -18,7 +18,18 @@ ruta relativa → SHA-256 de cada fichero, sin incluir las adiciones locales.
 
 Se añadieron traducciones `i18n/es.po` a `l10n_es_atc_mod425` y
 `l10n_es_atc_sii_oca`, y la etiqueta «Código» en `base_location`.
-No se han modificado Python, XML ni manifests respecto a las fuentes fijadas.
+Se registran además ajustes locales de pruebas en `account_invoice_refund_link`
+y `l10n_es_deca_oca`: idioma explícito de las muestras y selección anónima de la
+base para pruebas HTTP en servidores con varias bases.
+
+`l10n_es_atc_mod415` corrige el asunto traducido del correo, que conservaba
+variables `${...}` antiguas y la compañía del usuario. La versión `20.0.1.0.1`
+usa las variables actuales y la compañía de la declaración; su migración solo
+repara el texto español defectuoso exacto y conserva los asuntos personalizados.
+Las pruebas comprueban también que el año se sustituye sin dejar variables.
+
+`account_invoice_refund_link` adopta la propuesta integrada OCA 2559, sucesora
+de la 2528 cerrada, con su migración y traducciones upstream.
 
 `base_location` procede de la variante Tecnativa
 `20.0-mig-base_location-city_code`, commit
@@ -120,7 +131,7 @@ provisional y actualizar el registro de procedencia de forma coordinada.
 | `account_banking_mandate` | [1644](https://github.com/OCA/bank-payment/pull/1644) | Provisional |
 | `account_banking_pain_base` | [1638](https://github.com/OCA/bank-payment/pull/1638) | Provisional |
 | `account_banking_sepa_direct_debit` | [1657](https://github.com/OCA/bank-payment/pull/1657) | Provisional |
-| `account_invoice_refund_link` | [2528](https://github.com/OCA/account-invoicing/pull/2528) | Provisional |
+| `account_invoice_refund_link` | [2559](https://github.com/OCA/account-invoicing/pull/2559) | Integrado |
 | `account_payment_mode` | [1635](https://github.com/OCA/bank-payment/pull/1635) | Provisional |
 | `account_payment_order` | [1636](https://github.com/OCA/bank-payment/pull/1636) | Provisional |
 | `account_statement_base` | [1048](https://github.com/OCA/account-reconcile/pull/1048) | Provisional |

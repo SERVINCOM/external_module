@@ -14,11 +14,10 @@ class AccountMove(models.Model):
     )
 
     def copy_data(self, default=None):
-        """Don't link the copied lines when the copy is not a reversal, like the
-        new draft invoice created by the "Reverse and Create Invoice" option of
-        the reversal wizard. Only the reversal copy gets ``reversed_entry_id`` in
-        the default values, so we use it to tell them apart.
-        """
+        # Don't link the copied lines when the copy is not a reversal, like the new
+        # draft invoice created by the "Reverse and Create Invoice" option of the
+        # reversal wizard. Only the reversal copy gets ``reversed_entry_id`` in the
+        # default values, so we use it to tell them apart.
         if self.env.context.get("link_origin_line") and not (default or {}).get(
             "reversed_entry_id"
         ):

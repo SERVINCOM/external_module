@@ -27,7 +27,10 @@ class TestInvoiceRefundLinkBase(BaseCommon):
                 tracking_disable=True,
             )
         )
-        cls.partner = cls.env["res.partner"].create({"name": "Test partner"})
+        # The reference assertion below expects the partner's language in English.
+        cls.partner = cls.env["res.partner"].create(
+            {"name": "Test partner", "lang": "en_US"}
+        )
         default_line_account = cls.env["account.account"].create(
             {
                 "name": "TESTACC",

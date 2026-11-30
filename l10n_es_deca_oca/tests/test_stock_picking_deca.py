@@ -19,12 +19,15 @@ class TestStockPickingDeca(TransactionCase):
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
-        cls.env = cls.env(context=dict(cls.env.context, tracking_disable=True))
+        cls.env = cls.env(
+            context=dict(cls.env.context, tracking_disable=True, lang="en_US")
+        )
         # Create partner
         cls.partner = cls.env["res.partner"].create(
             {
                 "name": "Test Partner",
                 "vat": "ES12345678Z",
+                "lang": "en_US",
             }
         )
         # Create carrier contact
