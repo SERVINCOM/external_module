@@ -1,0 +1,10 @@
+# Additional Python distributions for the pinned Odoo 20 localization sources.
+# Keep the existing Odoo requirements and validate with pip --dry-run/pip check.
+Unidecode==1.4.0
+deepdiff==7.0.1
+openupgradelib==3.13.7
+pycountry==26.2.16
+xmlsig==1.0.1
+pypdf==7.2.0
+ordered-set==4.1.0
+cssselect==1.6.0

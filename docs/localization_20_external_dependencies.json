@@ -1,0 +1,13 @@
+[
+  {
+    "module": "mis_builder",
+    "upstream_repository": "https://github.com/OCA/mis-builder",
+    "pull_request": "https://github.com/OCA/mis-builder/pull/842",
+    "commit": "9b90474109a0b5882bfe2b189623dfd64af472c3",
+    "version": "20.0.1.0.0",
+    "license": "AGPL-3",
+    "provisional": true,
+    "deployment": "Update the existing OCA/mis-builder checkout; do not add a duplicate addon here.",
+    "upstream_tests": "Odoo and OCB checks passed on this exact commit; local installation pending."
+  }
+]
