@@ -240,8 +240,11 @@ class TestStockPickingDeca(TransactionCase):
 
     def test_05_render_report(self):
         """Test rendering the report HTML to ensure QWeb template parses correctly."""
-        report = self.env["ir.actions.report"]._get_report_from_name(
-            "l10n_es_deca_oca.report_deca"
+        # Report lookup restores the user's context, including its language.
+        report = (
+            self.env["ir.actions.report"]
+            ._get_report_from_name("l10n_es_deca_oca.report_deca")
+            .with_context(lang="en_US")
         )
         # 1. Picking Out with Carrier Contact
         html, _ext = report._render_qweb_html(report.report_name, self.picking.ids)

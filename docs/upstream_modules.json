@@ -652,7 +652,7 @@
       {
         "path": "tests/test_stock_picking_deca.py",
         "action": "modified",
-        "reason": "explicit English report test fixture"
+        "reason": "Explicit English fixture and rendering context after report lookup restores the user language"
       }
     ],
     "validation_status": "static_only_pending_odoo_install_and_tests",
