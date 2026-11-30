@@ -512,7 +512,13 @@
     "license": "AGPL-3",
     "upstream_status": "pending_oca_merge",
     "provisional": true,
-    "local_changes": [],
+    "local_changes": [
+      {
+        "path": "tests/test_l10n_es_aeat_sii.py",
+        "action": "modified",
+        "reason": "Administrative company reassignment only in test fixture; preserve accounting user for SII assertions when stock is installed"
+      }
+    ],
     "validation_status": "static_only_pending_odoo_install_and_tests",
     "source_tree_sha256": "595f8f0633d936ec67569e33392488ddab1c5ee0b51bd6aaa01f517aab769794"
   },

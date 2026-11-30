@@ -32,6 +32,11 @@ Las pruebas comprueban también que el año se sustituye sin dejar variables.
 `account_invoice_refund_link` adopta la propuesta integrada OCA 2559, sucesora
 de la 2528 cerrada, con su migración y traducciones upstream.
 
+La prueba de cambio de compañía de un contacto en `l10n_es_aeat_sii_oca`
+prepara ese cambio administrativo con `sudo` cuando está instalado almacén.
+Las comprobaciones del SII conservan el usuario contable de prueba; no se
+amplían los permisos del módulo ni de los usuarios reales.
+
 `base_location` procede de la variante Tecnativa
 `20.0-mig-base_location-city_code`, commit
 `9f46850e513d9de239f435f63821326c6c881701`, requerida expresamente por los
