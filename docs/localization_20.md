@@ -3,7 +3,7 @@
 Preparación de SERVINCOM SOLUCIONES, S.L., revisada el 30 de noviembre de 2026.
 
 **Estado: 54 de 56 módulos comprobados e instalados en tres demos existentes;
-dos módulos pendientes.**
+dos módulos aplazados hasta su validación por OCA.**
 No equivale a una aprobación de OCA ni a una validación de declaraciones fiscales.
 
 ## Alcance y procedencia
@@ -92,10 +92,12 @@ Mantener el SII desactivado por compañía y no configurar certificados ni activ
 envíos. La incorporación del conector no autoriza presentar declaraciones ni
 transmitir facturas a AEAT/ATC.
 
-Pruebas mínimas pendientes:
+Comprobaciones pendientes y módulos aplazados:
 
-1. Resolver el fallo de pruebas de `l10n_es_vat_prorate` y después comprobar
-   `l10n_es_aeat_mod303_vat_prorate`, que depende de él.
+1. Por decisión del usuario del 30 de noviembre de 2026, aplazar
+   `l10n_es_vat_prorate` y `l10n_es_aeat_mod303_vat_prorate` hasta su validación
+   por OCA. Antes de retomarlos, revisar su compatibilidad con deducibilidad
+   parcial y repetir sus pruebas. No instalar ni actualizar automáticamente.
 2. Revisar menús y permisos AEAT/ATC desde Odoo.
 3. Abrir, calcular y comprobar 420 y 425 con datos de prueba existentes;
    contrastar cuotas, rectificativas y compensaciones.
@@ -103,8 +105,8 @@ Pruebas mínimas pendientes:
    upstream simulan la descarga y ejecución Java y no prueban el programa real.
 5. Comprobar multicompañía y acceso de un usuario sin permisos fiscales.
 6. Comprobar que el SII sigue desactivado y no se han enviado facturas.
-7. Instalar los dos módulos pendientes en las otras bases autorizadas solo
-   después de resolver el fallo y superar sus pruebas.
+7. Si se retoma la instalación de los dos módulos aplazados, hacerlo mediante
+   una nueva intervención autorizada, después de superar sus pruebas.
 
 ## Validación realizada
 
@@ -124,14 +126,22 @@ En una demo existente han terminado correctamente las operaciones de 54 de los
 pruebas propias: se ha comprobado su instalación, no una batería inexistente.
 Los resultados por módulo están registrados en `upstream_modules.json`.
 
-Quedan pendientes `l10n_es_vat_prorate`, instalado en la primera demo con un
-fallo de pruebas aún por diagnosticar, y `l10n_es_aeat_mod303_vat_prorate`, no
-instalado al depender del anterior. Los otros 54 módulos se han instalado en
+Quedan aplazados `l10n_es_vat_prorate`, instalado únicamente en la primera demo
+durante las pruebas, y `l10n_es_aeat_mod303_vat_prorate`, no instalado en ninguna
+de las tres. No se ha activado ni configurado la prorrata para uso operativo.
+El registro de prorrata muestra 3 fallos de aserción y 0 errores de 42 pruebas.
+En esos tres casos se espera la cuenta de parte privada del diario, pero se
+obtiene la cuenta de gasto de la línea: coincide con el cambio que realiza
+`l10n_es_account_partial_deductibility`, también instalado. Esta diferencia
+requiere revisar la combinación de ambos módulos y sus expectativas de prueba;
+no se presenta como una validación funcional de prorrata.
+
+Los otros 54 módulos se han instalado en
 las tres bases existentes. En cada una de las otras dos se han ejecutado 27
 operaciones de instalación con 297 pruebas correctas; sus dependencias ya se
 habían probado individualmente en la primera. La consulta final del inventario
-confirma los 54 módulos instalados y sus versiones en las tres bases. No se han creado ni clonado bases,
-configurado certificados ni activado envíos electrónicos.
+confirma los 54 módulos instalados y sus versiones en las tres bases. No se han
+creado ni clonado bases, configurado certificados ni activado envíos electrónicos.
 
 No se ha validado ningún formulario en navegador ni la generación real de los
 PDF de ATC. Los 420 y 425 han pasado respectivamente 16 y 6 pruebas Odoo en la

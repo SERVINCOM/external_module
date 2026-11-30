@@ -456,7 +456,10 @@
     "provisional": true,
     "local_changes": [],
     "validation_status": "pending_dependency_validation",
-    "source_tree_sha256": "3bdfbd1c80fdee86809efb601e92f3963e2461c4f883ec413cc7fecf8fb03d4e"
+    "source_tree_sha256": "3bdfbd1c80fdee86809efb601e92f3963e2461c4f883ec413cc7fecf8fb03d4e",
+    "deployment_status": "deferred_pending_oca_validation",
+    "deployment_decision_date": "2026-11-30",
+    "deployment_note": "User deferred further installation until OCA validation; no automatic deployment."
   },
   {
     "module": "l10n_es_aeat_mod347",
@@ -893,8 +896,16 @@
     "upstream_status": "pending_oca_merge",
     "provisional": true,
     "local_changes": [],
-    "validation_status": "odoo20_tests_failed_pending_diagnosis",
-    "source_tree_sha256": "11eb4e374a769072427f650f100bcf1c8682858476fb2298b8d0a58795f4725a"
+    "validation_status": "odoo20_assertion_failures_with_partial_deductibility",
+    "source_tree_sha256": "11eb4e374a769072427f650f100bcf1c8682858476fb2298b8d0a58795f4725a",
+    "deployment_status": "deferred_pending_oca_validation",
+    "deployment_decision_date": "2026-11-30",
+    "deployment_note": "User deferred further installation until OCA validation; no automatic deployment.",
+    "validation_date": "2026-11-30",
+    "odoo_module_test_count": 42,
+    "odoo_module_test_failures": 3,
+    "odoo_module_test_errors": 0,
+    "validation_note": "Three tests expect the journal private-share account; installed partial-deductibility addon assigns these lines to the expense account. Combined behavior remains unvalidated."
   },
   {
     "module": "report_csv",
