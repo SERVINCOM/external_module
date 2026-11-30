@@ -171,15 +171,18 @@
     "module": "base_location",
     "upstream_repository": "https://github.com/OCA/partner-contact",
     "pull_request": "https://github.com/OCA/partner-contact/pull/2478",
-    "source_repository": "https://github.com/Studio73/partner-contact",
-    "commit": "b26f68df6358537e978eb9d923cf1c1e561b4900",
+    "source_repository": "https://github.com/Tecnativa/partner-contact",
+    "commit": "9f46850e513d9de239f435f63821326c6c881701",
     "version": "20.0.1.0.1",
     "license": "AGPL-3",
     "upstream_status": "pending_oca_merge",
     "provisional": true,
-    "local_changes": [],
+    "local_changes": [
+      "i18n/es.po: Spanish translation for city Code field"
+    ],
     "validation_status": "static_only_pending_odoo_install_and_tests",
-    "source_tree_sha256": "5f35da7a4cef35a59f644c0c4d97345cf9b55c85b52dda23a7caf210ca4f6a75"
+    "source_tree_sha256": "bbd569d2d962ab0a34b3ba8b5221bdcf54899a3c26d94a821efa0fa14be99afd",
+    "source_branch": "20.0-mig-base_location-city_code"
   },
   {
     "module": "base_location_geonames_import",

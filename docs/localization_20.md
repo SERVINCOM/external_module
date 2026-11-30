@@ -2,7 +2,7 @@
 
 Preparación de SERVINCOM SOLUCIONES, S.L., revisada el 30 de noviembre de 2026.
 
-**Estado: fuentes preparadas; instalación y pruebas funcionales pendientes.**
+**Estado: instalación y pruebas en curso en una demo existente.**
 No equivale a una aprobación de OCA ni a una validación de declaraciones fiscales.
 
 ## Alcance y procedencia
@@ -16,8 +16,16 @@ README y pruebas de los autores originales.
 El SHA-256 del árbol de origen se calcula sobre el JSON ordenado de la relación
 ruta relativa → SHA-256 de cada fichero, sin incluir las adiciones locales.
 
-Solo se añadieron traducciones `i18n/es.po` a `l10n_es_atc_mod425` y
-`l10n_es_atc_sii_oca`. No se han modificado Python, XML ni manifests upstream.
+Se añadieron traducciones `i18n/es.po` a `l10n_es_atc_mod425` y
+`l10n_es_atc_sii_oca`, y la etiqueta «Código» en `base_location`.
+No se han modificado Python, XML ni manifests respecto a las fuentes fijadas.
+
+`base_location` procede de la variante Tecnativa
+`20.0-mig-base_location-city_code`, commit
+`9f46850e513d9de239f435f63821326c6c881701`, requerida expresamente por los
+`test-requirements.txt` de los modelos 420 y 425. Añade `res.city.code` sobre
+la propuesta OCA 2478 y corrige un icono para Odoo 20. La propuesta base sin
+esa ampliación instala, pero falla al preparar las pruebas de los modelos ATC.
 
 MIS Builder se mantiene en su checkout OCA existente. La versión requerida está
 fijada en `localization_20_external_dependencies.json`. No se incluye otra copia
@@ -83,14 +91,14 @@ Pruebas mínimas pendientes:
 - 606 ficheros Python analizados sin ejecutarlos ni generar bytecode.
 - 248 documentos XML bien formados.
 - 56 catálogos `es.po` comprobados con `msgfmt --check --check-format`.
-- Comparación SHA-256 con las fuentes fijadas: las únicas adiciones son las dos
-  traducciones indicadas.
+- Comparación SHA-256 con las fuentes fijadas, salvo las traducciones locales
+  indicadas y registradas en `upstream_modules.json`.
 
 Se conservan seis avisos no bloqueantes de cabeceras PO originales upstream
 (campos Language/Language-Team), sin modificar sus traducciones.
 
-Las comprobaciones anteriores son estáticas. No se ha ejecutado Odoo ni se ha
-validado ningún formulario en navegador. La propuesta de prorrata de IVA
+Las comprobaciones anteriores son estáticas; las pruebas Odoo están en curso.
+No se ha validado ningún formulario en navegador. La propuesta de prorrata de IVA
 [5398](https://github.com/OCA/l10n-spain/pull/5398) no tenía resultados CI en su
 último commit al revisarla: requiere pruebas locales antes de desplegarla.
 Los 420 y 425 tenían pruebas Odoo/OCB correctas, pero seguían pendientes de
