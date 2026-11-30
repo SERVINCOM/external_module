@@ -23,6 +23,8 @@ class TestL10nEsFacturaeXml(CommonTest):
         cls.company.sudo().write(
             {"name": "Empresa de Prueba", "vat": "ESA12345674", "phone": "926000000"}
         )
+        # The reference XML fixes the issuer's LanguageName to English.
+        cls.company.partner_id.sudo().lang = "en_US"
         cls.bank.bank_bic = "CAIXESBBXXX"
         cls.administration = cls.env["res.partner"].create(
             {

@@ -19,7 +19,8 @@ ruta relativa → SHA-256 de cada fichero, sin incluir las adiciones locales.
 Se añadieron traducciones `i18n/es.po` a `l10n_es_atc_mod425` y
 `l10n_es_atc_sii_oca`, y la etiqueta «Código» en `base_location`.
 Se registran además ajustes locales de pruebas en `account_invoice_refund_link`
-y `l10n_es_deca_oca`: idioma explícito de las muestras y selección anónima de la
+y `l10n_es_deca_oca`, y del emisor del XML de referencia de `l10n_es_facturae`:
+idioma explícito de las muestras y selección anónima de la
 base para pruebas HTTP en servidores con varias bases.
 
 `l10n_es_atc_mod415` corrige el asunto traducido del correo, que conservaba
